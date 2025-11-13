@@ -14,7 +14,7 @@ function ListaProduktow({nazwa, kupiony}) {
     return ((
         <div className="lista-produktow">
             <ul>
-                <li onClick={kupujProdukty}>{jestKupiony ? <p className="kupiony-produkt">{nazwa}</p> : <p>{nazwa}</p>}</li>
+                <li onClick={kupujProdukty}>{jestKupiony ? <p className="kupiony-produkt">{nazwa}</p> : <p>{nazwa}</p>}</li> <button>USUŃ</button>
             </ul>
         </div>
     ))

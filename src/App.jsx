@@ -22,11 +22,14 @@ function App() {
   { id: 4, nazwa: "balon 420", kupiony: false },
 ])
 
+  setDaneProduktow([{id: Date.now(), nazwa: {nazwaProduktu}, kupiony: false}]),
+
+
   function dodajProdukt(){
-    console.log(daneProduktow)
-    daneProduktow.push(nazwaProduktu)
+    console.log(useState([]))
+    useState([]).push(nazwaProduktu)
     
-    console.log(daneProduktow)
+    console.log(useState([]))
   }
 
   function handleZmiana(event){
@@ -38,12 +41,12 @@ function App() {
   return (
     <>
         <input type="text" onChange={(event) => handleZmiana(event)} />
-        <input type="button" value="DODAJ" onClick={dodajProdukt} />
+        <input type="button" value="DODAJ" onClick={dodajProdukt()} />
       
 
 <br /><br />
       <div className="lista-produktow">
-        {daneProduktow.map((produkty) => (
+        {useState([]).map((produkty) => (
           <ListaProduktow key={produkty.id} nazwa={produkty.nazwa} kupiony={produkty.kupiony} />
         ))}
       </div>
